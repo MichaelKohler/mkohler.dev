@@ -1,5 +1,55 @@
 [
   {
+    "createdAt": "2026-11-30T13:33:56.000Z",
+    "description": "Reuse wallet details",
+    "link": "https://github.com/WICG/webmonetization/issues/801#issuecomment-7280027874",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-11-30T12:55:14.000Z",
+    "description": "WICG/webmonetization: chore(ci): add GitHub Action lockfile (#822)",
+    "link": "https://github.com/WICG/webmonetization/commit/07e2587561869d2da6e779928635543be0179849",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-11-30T12:55:04.000Z",
+    "description": "interledger/publisher-tools: chore(ci): add GitHub Action lockfile (#1016)",
+    "link": "https://github.com/interledger/publisher-tools/commit/28d8694da485235b06f628d7d8d5437f21b562ef",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-11-30T12:31:35.000Z",
+    "description": "chore(ci): add GitHub Action lockfile",
+    "link": "https://github.com/WICG/webmonetization/pull/822#pullrequestreview-6112206112",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-11-30T09:38:44.000Z",
+    "description": "feat(spec/flows): adjust to payment session improvements",
+    "link": "https://github.com/WICG/webmonetization/pull/808#pullrequestreview-6109788019",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-11-26T07:26:40.000Z",
     "description": "First pass review edits",
     "link": "https://github.com/WICG/webmonetization/pull/833#pullrequestreview-6070025959",
