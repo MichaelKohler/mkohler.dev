@@ -1,5 +1,143 @@
 [
   {
+    "createdAt": "2026-12-02T16:32:05.000Z",
+    "description": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/134#pullrequestreview-6154966344",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
+    "createdAt": "2026-12-02T11:02:11.000Z",
+    "description": "chore(ci): delete workflow to delete artifacts",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1567",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T10:03:01.000Z",
+    "description": "chore(deps): update dependency react-router to v8.5.1 [security]",
+    "link": "https://github.com/interledger/publisher-tools/pull/1018#pullrequestreview-6148625967",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:44:42.000Z",
+    "description": "Create list of strings to be moved to localization file",
+    "link": "https://github.com/interledger/publisher-tools/issues/1003#issuecomment-7341420327",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:44:25.000Z",
+    "description": "E2E Testing - Implementing the remaining wdio tests",
+    "link": "https://github.com/interledger/web-monetization-extension/issues/1556#issuecomment-7341413356",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:44:00.000Z",
+    "description": "Separate controllers per \"client\" for interaction tools",
+    "link": "https://github.com/interledger/publisher-tools/issues/332#issuecomment-7341402042",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:43:52.000Z",
+    "description": "Ability to use config from different wallet address",
+    "link": "https://github.com/interledger/publisher-tools/issues/343#issuecomment-7341398610",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:43:31.000Z",
+    "description": "Preview mode for Widget tool views",
+    "link": "https://github.com/interledger/publisher-tools/issues/556#issuecomment-7341389961",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T09:43:19.000Z",
+    "description": "E2E - Create Restore handling test",
+    "link": "https://github.com/interledger/publisher-tools/issues/1007#issuecomment-7341384811",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-02T07:30:51.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group across 1 directory with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/133#pullrequestreview-6146438540",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
+    "createdAt": "2026-12-02T07:28:28.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 4 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/132#issuecomment-7338226820",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments"
+  },
+  {
+    "createdAt": "2026-12-02T07:27:40.000Z",
+    "description": "build(deps): bump jsdom from 31.0.0 to 31.0.1 in the production-dependencies group",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/131#pullrequestreview-6146402274",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
+    "createdAt": "2026-12-02T07:27:14.000Z",
+    "description": "build(deps-dev): bump ava from 8.4.0 to 8.5.0 in the development-dependencies group",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/367#pullrequestreview-6146397650",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-01T10:15:37.000Z",
+    "description": "Flows: improve error handling",
+    "link": "https://github.com/WICG/webmonetization/issues/809#issuecomment-7307913650",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-01T06:45:32.000Z",
+    "description": "Rearrangements",
+    "link": "https://github.com/WICG/webmonetization/pull/836#pullrequestreview-6126374182",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-11-30T13:33:56.000Z",
     "description": "Reuse wallet details",
     "link": "https://github.com/WICG/webmonetization/issues/801#issuecomment-7280027874",
