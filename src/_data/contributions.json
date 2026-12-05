@@ -1,5 +1,105 @@
 [
   {
+    "createdAt": "2026-12-04T13:20:36.000Z",
+    "description": "feat(spec): add custom rate as part of permissions",
+    "link": "https://github.com/WICG/webmonetization/pull/740#pullrequestreview-6189719828",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-04T13:09:57.000Z",
+    "description": "WICG/webmonetization: feat(spec/flows): adjust to payment session improvements (#808)",
+    "link": "https://github.com/WICG/webmonetization/commit/7744842894943768d69e82b77920ec89a10ca2b5",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-04T11:47:49.000Z",
+    "description": "WICG/webmonetization: feat(spec): add initial spec of permissions integration (#741)\n\nCo-authored-by: Sid Vishnoi <8426945+sidvishnoi@users.noreply.github.com>\nCo-authored-by: Alexander Surkov <surkov.alexander@gmail.com>",
+    "link": "https://github.com/WICG/webmonetization/commit/8563c92c182c61d87dc5619fb19166034288c88f",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-04T11:42:46.000Z",
+    "description": "feat(spec): add initial spec of permissions integration",
+    "link": "https://github.com/WICG/webmonetization/pull/741#pullrequestreview-6188316438",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-04T08:45:56.000Z",
+    "description": "Preview mode for Widget tool views",
+    "link": "https://github.com/interledger/publisher-tools/issues/556#issuecomment-7406369281",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-04T08:24:13.000Z",
+    "description": "feat(spec): add initial spec of permissions integration",
+    "link": "https://github.com/WICG/webmonetization/pull/741#pullrequestreview-6185721900",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-03T14:29:02.000Z",
+    "description": "chore: build PR previews for the flows and extensions API specs",
+    "link": "https://github.com/WICG/webmonetization/pull/839#pullrequestreview-6171743277",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-03T11:03:42.000Z",
+    "description": "feat(website): add CTA to the hero section",
+    "link": "https://github.com/WICG/webmonetization/pull/838",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-03T06:54:12.000Z",
+    "description": "Use pr-preview's multi-spec config so flows and extensions API PRs get previews",
+    "link": "https://github.com/WICG/webmonetization/issues/837#issuecomment-7370365342",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-03T06:39:26.000Z",
+    "description": "E2E Testing - Implementing the remaining wdio tests",
+    "link": "https://github.com/interledger/web-monetization-extension/issues/1556#issuecomment-7370081650",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-12-02T16:32:05.000Z",
     "description": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
     "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/134#pullrequestreview-6154966344",
