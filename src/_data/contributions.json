@@ -1,5 +1,19 @@
 [
   {
+    "createdAt": "2026-12-06T14:27:20.000Z",
+    "description": "MichaelKohler/volunteer-contributions-fetch: feat(gerrit): add new Gerrit source (#135)",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/commit/65d1b3254534ea51f853202d27d0b1181492fcdb",
+    "type": "GitHub Commit",
+    "source": "github-commit"
+  },
+  {
+    "createdAt": "2026-12-06T14:22:32.000Z",
+    "description": "feat(gerrit): add new Gerrit source",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/135",
+    "type": "Created PR",
+    "source": "github-pr-created"
+  },
+  {
     "createdAt": "2026-12-04T13:20:36.000Z",
     "description": "feat(spec): add custom rate as part of permissions",
     "link": "https://github.com/WICG/webmonetization/pull/740#pullrequestreview-6189719828",
@@ -1935,6 +1949,16 @@
     ]
   },
   {
+    "createdAt": "2026-11-16T14:37:55.000Z",
+    "description": "[WebMonetization] Add the skeleton of the monetization link resource",
+    "link": "https://chromium-review.googlesource.com/c/chromium/src/+/8801574#message-3145b85ce5fc91a18092f32a8083d59c8bb07cca",
+    "type": "Commented on a Change List",
+    "source": "gerrit-comments",
+    "tags": [
+      "volunteer"
+    ]
+  },
+  {
     "createdAt": "2026-11-16T13:40:58.000Z",
     "description": "test(e2e): run connectAutoKeyTestWallet tests in Firefox with WebdriverIO",
     "link": "https://github.com/interledger/web-monetization-extension/pull/1560#pullrequestreview-5920937681",
@@ -2336,6 +2360,16 @@
     "source": "github-reviews"
   },
   {
+    "createdAt": "2026-11-10T23:38:10.000Z",
+    "description": "chromium/src: Exclude https://pay.google.com/authentication from kOther log in PaymentRequest::Init()",
+    "link": "https://chromium.googlesource.com/chromium/src/+/480258dec392963093f37a7129147f6daa26c03a",
+    "type": "Commit",
+    "source": "gerrit-commits",
+    "tags": [
+      "volunteer"
+    ]
+  },
+  {
     "createdAt": "2026-11-10T20:43:31.000Z",
     "description": "build(deps-dev): bump the development-dependencies group with 2 updates",
     "link": "https://github.com/mozillach/mozilla-watcher/pull/363#pullrequestreview-5849039554",
@@ -2413,6 +2447,16 @@
     "source": "github-pr-created",
     "tags": [
       "work"
+    ]
+  },
+  {
+    "createdAt": "2026-11-09T09:46:13.000Z",
+    "description": "Exclude https://pay.google.com/authentication from kOther log in PaymentRequest::Init()",
+    "link": "https://chromium-review.googlesource.com/c/chromium/src/+/8774887",
+    "type": "Created a Change List",
+    "source": "gerrit-changes-created",
+    "tags": [
+      "volunteer"
     ]
   },
   {
