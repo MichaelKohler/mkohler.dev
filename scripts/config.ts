@@ -24,14 +24,6 @@ export const config: Config = {
       stopDate: "2026-07-01",
       tagRules: [{ tags: ["volunteer"] }],
     },
-    {
-      enabled: true,
-      baseUrl: "https://chromium-review.googlesource.com",
-      repositoryBaseUrl: "https://chromium.googlesource.com",
-      username: "michael@interledger.org",
-      stopDate: "2026-07-01",
-      tagRules: [{ tags: ["work"] }],
-    },
   ],
   github: {
     enabled: true,
