@@ -15,6 +15,24 @@ export const config: Config = {
     keepDeletedPost: true,
     tagRules: [{ tags: ["mozilla"] }],
   },
+  gerrit: [
+    {
+      enabled: true,
+      baseUrl: "https://chromium-review.googlesource.com",
+      repositoryBaseUrl: "https://chromium.googlesource.com",
+      username: "me@michaelkohler.info",
+      stopDate: "2026-07-01",
+      tagRules: [{ tags: ["volunteer"] }],
+    },
+    {
+      enabled: true,
+      baseUrl: "https://chromium-review.googlesource.com",
+      repositoryBaseUrl: "https://chromium.googlesource.com",
+      username: "michael@interledger.org",
+      stopDate: "2026-07-01",
+      tagRules: [{ tags: ["work"] }],
+    },
+  ],
   github: {
     enabled: true,
     allowPrivate: true, // needed due to using fine-grained PAT
