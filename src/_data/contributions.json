@@ -1,5 +1,122 @@
 [
   {
+    "createdAt": "2026-12-09T12:47:38.000Z",
+    "description": "fix: send payment intent incomingAmount as string to Rhyza",
+    "link": "https://github.com/interledger/testnet/pull/2303",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T12:43:10.000Z",
+    "description": "fix(local): sync rhyza.yaml with Rhyza main",
+    "link": "https://github.com/interledger/testnet/pull/2302",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T10:51:15.000Z",
+    "description": "test(e2e): run reconnectAutoKeyTestWallet tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1568#pullrequestreview-6258745363",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T08:45:39.000Z",
+    "description": "test(e2e): run reconnectAutoKeyTestWallet tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1568#pullrequestreview-6256497944",
+    "type": "Requested changes on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T08:18:28.000Z",
+    "description": "chore(deps-dev): bump minimatch from 11.0.9 to 11.0.10",
+    "link": "https://github.com/WICG/webmonetization/pull/841#pullrequestreview-6256477059",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T08:17:32.000Z",
+    "description": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2",
+    "link": "https://github.com/WICG/webmonetization/pull/840#pullrequestreview-6256465871",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-09T08:14:33.000Z",
+    "description": "Flows: allow signing algorithms other than Ed25519 (post-quantum)",
+    "link": "https://github.com/WICG/webmonetization/issues/842#issuecomment-7544778898",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-08T06:28:37.000Z",
+    "description": "build(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/370#pullrequestreview-6235370026",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-08T06:28:13.000Z",
+    "description": "build(deps-dev): bump ava from 8.5.0 to 8.6.0 in the development-dependencies group",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/369#pullrequestreview-6235366271",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-08T06:27:36.000Z",
+    "description": "Add Firefox-AI",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/371#pullrequestreview-6235360794",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-07T21:12:33.000Z",
+    "description": "build(deps): bump minimatch from 11.0.9 to 11.0.10",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/368#pullrequestreview-6229709543",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-07T21:11:44.000Z",
+    "description": "build(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/136#pullrequestreview-6229697991",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
     "createdAt": "2026-12-06T14:27:20.000Z",
     "description": "MichaelKohler/volunteer-contributions-fetch: feat(gerrit): add new Gerrit source (#135)",
     "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/commit/65d1b3254534ea51f853202d27d0b1181492fcdb",
@@ -1955,7 +2072,7 @@
     "type": "Commented on a Change List",
     "source": "gerrit-comments",
     "tags": [
-      "work"
+      "volunteer"
     ]
   },
   {
