@@ -63,4 +63,9 @@ export const config: Config = {
     displayName: "cyphix1",
     stopDate: "2024-11-01",
   },
+  wiki: {
+    enabled: false,
+    baseUrl: "https://wiki.mozilla.org/api.php",
+    username: "michaelkohler",
+  },
 };
