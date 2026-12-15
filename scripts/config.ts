@@ -52,7 +52,7 @@ export const config: Config = {
     ],
   },
   bugzilla: {
-    enabled: true,
+    enabled: false,
     baseUrl: "https://bugzilla.mozilla.org",
     username: "me@michaelkohler.info",
     stopDate: "2008-01-01",
