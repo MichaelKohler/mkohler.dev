@@ -1,5 +1,132 @@
 [
   {
+    "createdAt": "2026-12-15T10:07:02.000Z",
+    "description": "test(e2e): run walletBudget tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1569#pullrequestreview-6348682739",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-15T09:44:26.000Z",
+    "description": "test(e2e): run walletBudget tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1569#pullrequestreview-6348254709",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-15T09:43:06.000Z",
+    "description": "test(e2e): run walletBudget tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1569#pullrequestreview-6348229422",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-15T08:54:20.000Z",
+    "description": "test(e2e): run walletBudget tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1569#pullrequestreview-6347451019",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-15T07:38:40.000Z",
+    "description": "feat: add payment passkeys",
+    "link": "https://github.com/interledger/testnet/pull/2304",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T15:09:25.000Z",
+    "description": "fix(spec/flows): properly clean up storage on wallet connection failures and other smaller fixes",
+    "link": "https://github.com/WICG/webmonetization/pull/823#issuecomment-7703602511",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T12:51:35.000Z",
+    "description": "feat: add Secure Payment Confirmation",
+    "link": "https://github.com/interledger/open-payments-specifications/pull/54",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T08:07:38.000Z",
+    "description": "E2E tests for SPC flow",
+    "link": "https://github.com/interledger/rhyza/issues/529",
+    "type": "Created Issue Report",
+    "source": "github-issues-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T08:07:34.000Z",
+    "description": "Auth: verify SPC assertion in continuation",
+    "link": "https://github.com/interledger/rhyza/issues/528",
+    "type": "Created Issue Report",
+    "source": "github-issues-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T08:07:31.000Z",
+    "description": "SPC: passkey credential endpoints",
+    "link": "https://github.com/interledger/rhyza/issues/527",
+    "type": "Created Issue Report",
+    "source": "github-issues-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T08:07:31.000Z",
+    "description": "Auth: accept `spc` in grant request",
+    "link": "https://github.com/interledger/rhyza/issues/526",
+    "type": "Created Issue Report",
+    "source": "github-issues-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-14T08:07:26.000Z",
+    "description": "Spec: add `spc` interact method",
+    "link": "https://github.com/interledger/open-payments-specifications/issues/52",
+    "type": "Created Issue Report",
+    "source": "github-issues-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-11T10:06:50.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 7 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/137#pullrequestreview-6296716024",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
     "createdAt": "2026-12-09T12:47:38.000Z",
     "description": "fix: send payment intent incomingAmount as string to Rhyza",
     "link": "https://github.com/interledger/testnet/pull/2303",
