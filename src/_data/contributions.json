@@ -1,5 +1,25 @@
 [
   {
+    "createdAt": "2026-12-15T18:30:34.000Z",
+    "description": "mozillach/mozilla-watcher: Revert \"Reapply Disable Wiki fetching for now as fetching is not allowed again anymore\" (#372)\n\nThis reverts commit 495b91ca9d3c93a5245adca12c6248b361d607bb.\n\nCo-authored-by: MichaelKohler <330324+MichaelKohler@users.noreply.github.com>\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>",
+    "link": "https://github.com/mozillach/mozilla-watcher/commit/099dfae7acb90e4cc77b034b3954245f57022342",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-15T18:25:59.000Z",
+    "description": "Revert temporary Wiki fetching disablement",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/372",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
     "createdAt": "2026-12-15T10:07:02.000Z",
     "description": "test(e2e): run walletBudget tests in Firefox with WebdriverIO",
     "link": "https://github.com/interledger/web-monetization-extension/pull/1569#pullrequestreview-6348682739",
