@@ -1,5 +1,62 @@
 [
   {
+    "createdAt": "2026-12-16T16:33:59.000Z",
+    "description": "chore: add E2E test for SPC",
+    "link": "https://github.com/interledger/rhyza/pull/573",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-16T13:48:46.000Z",
+    "description": "Fire `load`/`error` only for users willing to pay",
+    "link": "https://github.com/WICG/webmonetization/issues/843#issuecomment-7772894571",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-16T11:59:03.000Z",
+    "description": "feat: add Secure Payment Confirmation",
+    "link": "https://github.com/interledger/open-payments-specifications/pull/54#pullrequestreview-6369311142",
+    "type": "Commented on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-16T09:04:18.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 4 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/138#pullrequestreview-6367777609",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
+    "createdAt": "2026-12-16T08:55:13.000Z",
+    "description": "feat: passkey management in Admin API",
+    "link": "https://github.com/interledger/rhyza/pull/562",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-16T08:23:38.000Z",
+    "description": "feat: implement SPC in Boutique",
+    "link": "https://github.com/interledger/testnet/pull/2305",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-12-15T18:30:34.000Z",
     "description": "mozillach/mozilla-watcher: Revert \"Reapply Disable Wiki fetching for now as fetching is not allowed again anymore\" (#372)\n\nThis reverts commit 495b91ca9d3c93a5245adca12c6248b361d607bb.\n\nCo-authored-by: MichaelKohler <330324+MichaelKohler@users.noreply.github.com>\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>",
     "link": "https://github.com/mozillach/mozilla-watcher/commit/099dfae7acb90e4cc77b034b3954245f57022342",
