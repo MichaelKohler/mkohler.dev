@@ -1,5 +1,15 @@
 [
   {
+    "createdAt": "2026-12-18T10:50:53.000Z",
+    "description": "test(e2e): run out-of-funds tests in Firefox with WebdriverIO",
+    "link": "https://github.com/interledger/web-monetization-extension/pull/1570#pullrequestreview-6408574342",
+    "type": "Requested changes on a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-12-17T11:15:00.000Z",
     "description": "feat(auth): accept spc in grant requests",
     "link": "https://github.com/interledger/rhyza/pull/551#pullrequestreview-6390067827",
