@@ -1,5 +1,35 @@
 [
   {
+    "createdAt": "2026-12-22T13:52:27.000Z",
+    "description": "mozillach/mozilla-watcher: Update design (#374)",
+    "link": "https://github.com/mozillach/mozilla-watcher/commit/52f417b42ce2a3085b2534940806fe180ae30219",
+    "type": "GitHub Commit",
+    "source": "github-commit",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-22T13:51:36.000Z",
+    "description": "Update design",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/374",
+    "type": "Created PR",
+    "source": "github-pr-created",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-22T07:17:50.000Z",
+    "description": "build(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/373#pullrequestreview-6454866763",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
     "createdAt": "2026-12-18T10:50:53.000Z",
     "description": "test(e2e): run out-of-funds tests in Firefox with WebdriverIO",
     "link": "https://github.com/interledger/web-monetization-extension/pull/1570#pullrequestreview-6408574342",
