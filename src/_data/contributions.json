@@ -1,5 +1,25 @@
 [
   {
+    "createdAt": "2026-12-25T13:27:58.000Z",
+    "description": "E2E Testing - Implementing the remaining wdio tests",
+    "link": "https://github.com/interledger/web-monetization-extension/issues/1556#issuecomment-8067483713",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "createdAt": "2026-12-25T13:06:46.000Z",
+    "description": "E2E - Create home page test",
+    "link": "https://github.com/interledger/publisher-tools/issues/1004#issuecomment-8067054142",
+    "type": "Commented on an Issue",
+    "source": "github-comments",
+    "tags": [
+      "work"
+    ]
+  },
+  {
     "createdAt": "2026-12-23T06:59:38.000Z",
     "description": "build(deps): bump jsdom from 31.0.1 to 31.3.0 in the production-dependencies group",
     "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/139#pullrequestreview-6474720547",
