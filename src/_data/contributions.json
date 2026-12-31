@@ -1,5 +1,57 @@
 [
   {
+    "createdAt": "2026-12-30T16:30:54.000Z",
+    "description": "build(deps): bump minimatch from 11.0.10 to 11.0.31",
+    "link": "https://github.com/mozillach/mozilla-watcher/pull/376#pullrequestreview-6563265204",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews",
+    "tags": [
+      "mozilla"
+    ]
+  },
+  {
+    "createdAt": "2026-12-30T12:46:32.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#pullrequestreview-6560373370",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
+    "createdAt": "2026-12-30T12:06:02.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#issuecomment-8220301112",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments"
+  },
+  {
+    "createdAt": "2026-12-30T11:56:25.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#issuecomment-8220065639",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments"
+  },
+  {
+    "createdAt": "2026-12-30T11:48:53.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#issuecomment-8219883174",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments"
+  },
+  {
+    "createdAt": "2026-12-30T11:28:11.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#issuecomment-8219382811",
+    "type": "Commented on a Pull Request",
+    "source": "github-comments"
+  },
+  {
+    "createdAt": "2026-12-30T11:27:12.000Z",
+    "description": "build(deps-dev): bump the development-dependencies group with 3 updates",
+    "link": "https://github.com/MichaelKohler/volunteer-contributions-fetch/pull/142#pullrequestreview-6559448729",
+    "type": "Approved a Pull Request",
+    "source": "github-reviews"
+  },
+  {
     "createdAt": "2026-12-28T22:30:41.000Z",
     "description": "build(deps-dev): bump ava from 8.6.0 to 8.6.1 in the development-dependencies group",
     "link": "https://github.com/mozillach/mozilla-watcher/pull/375#pullrequestreview-6537354206",
